@@ -10,7 +10,7 @@ import img6  from "./assets/6.jpeg";
 import img7  from "./assets/7.jpeg";
 import img8  from "./assets/8.jpeg";
 import img9  from "./assets/9.jpeg";
-import img10 from "./assets/profile.png";
+import img10 from "./assets/my-photo.jpeg";
 import st1 from "./assets/spendtrack1.jpeg";
 import st2 from "./assets/spendtrack2.jpeg";
 import st3 from "./assets/spendtrack3.jpeg";
